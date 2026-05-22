@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>SecureCheck</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L4 5v6c0 5.25 3.5 10.15 8 11.35C16.5 21.15 20 16.25 20 11V5L12 2z"
+            fill="#3b82f6" opacity="0.2" stroke="#3b82f6" stroke-width="1.5"
+            stroke-linejoin="round"/>
+          <path d="M9 12l2 2 4-4" stroke="#3b82f6" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>SecureCheck</span>
+      </div>
+      <div class="url-display" id="currentUrl">—</div>
+    </div>
+
+    <!-- SCORE -->
+    <div class="score-section">
+      <div class="score-circle">
+        <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <circle class="track" cx="60" cy="60" r="52" />
+          <circle class="progress" id="scoreCircle" cx="60" cy="60" r="52" />
+        </svg>
+        <div class="score-value" id="scoreValue">—</div>
+      </div>
+      <div class="score-label" id="scoreLabel">Analizando...</div>
+    </div>
+
+    <!-- LOADING -->
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <p>Consultando fuentes de seguridad...</p>
+    </div>
+
+    <!-- RESULTADO -->
+    <div id="resultPanel" style="display:none">
+      <div class="divider"></div>
+      <div class="checks-list" id="checksList"></div>
+      <div class="footer">
+        <a id="vtLink" href="#" target="_blank">Ver dominio en VirusTotal →</a>
+      </div>
+    </div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# ⚠️ API keys — NUNCA subir al repo
+config.js
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# ZIP de distribución (opcional, puedes quitarlo si quieres incluirlo)
+*.zip
